@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-24 -24 848 768">
+  <title>Blobby for Insight2Profit: analyst (standard)</title>
+<filter id="acc-analyst-standard-w"><feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 1 0"/></filter><mask id="acc-analyst-standard-m" maskUnits="userSpaceOnUse" x="-2000" y="-2000" width="5000" height="5000"><use href="#acc-analyst-standard" filter="url(#acc-analyst-standard-w)"/></mask>
+  <path d="M343.67,0C143.81,0,0,148.55,0,344.84s143.81,344.84,343.67,344.84,343.67-148.54,343.67-344.84S543.53,0,343.67,0Z" fill="#FF5FA2"/>
+  <path d="M337.89,319.29c0,17.46-15.4,30.85-35.08,30.54-16.63-.26-28.92-12.54-28.44-28.38.51-16.63,16.54-30.57,35.61-31.01,15.71-.35,27.9,12.25,27.9,28.85Z" fill="#4D122C"/>
+  <path d="M566.17,319.29c0,17.46-15.4,30.85-35.08,30.54-16.63-.26-28.92-12.54-28.44-28.38.51-16.63,16.54-30.57,35.61-31.01,15.71-.35,27.9,12.25,27.9,28.85Z" fill="#4D122C"/>
+  <path d="M367.74,342.07c-7.52,4.25-8.34,12.83,2.88,24.33,11.23,11.5,29.14,23.16,50.19,22.78,21.07-.08,39.86-11.46,51.66-25.65,1.36-1.6,6.37-6.65,6.04-12.46-.19-2.72-2.34-9.88-10.68-9.69-4.37.06-6.62,2.3-11.14,5.98-11.49,8.78-23.99,13.85-36.13,13.91-12.13.16-24.88-5.1-35.17-14.05-5.07-4.41-10.14-9.4-17.65-5.15Z" fill="#4D122C"/>
+  <g id="acc-analyst-standard">
+  <g transform="translate(0 0)"><g transform="rotate(8 650 560)">
+  <rect x="520" y="420" width="260" height="280" rx="30" fill="#FFFFFF"/>
+  <rect x="520" y="420" width="260" height="280" rx="30" fill="none" stroke="#00446A" stroke-width="8"/>
+  <text x="550" y="474" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="28" fill="#041C2C"></text>
+  <rect x="552" y="580" width="40" height="90" rx="10" fill="#00446A"/>
+  <rect x="606" y="540" width="40" height="130" rx="10" fill="#E56910"/>
+  <rect x="660" y="600" width="40" height="70" rx="10" fill="#3D9AD1"/>
+  <rect x="714" y="510" width="40" height="160" rx="10" fill="#F09A4E"/>
+</g></g>
+  </g>
+  <g mask="url(#acc-analyst-standard-m)" opacity="0.2"><path d="M343.67,0C143.81,0,0,148.55,0,344.84s143.81,344.84,343.67,344.84,343.67-148.54,343.67-344.84S543.53,0,343.67,0Z" fill="#FF5FA2"/></g>
+</svg>
